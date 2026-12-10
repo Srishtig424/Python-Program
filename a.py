@@ -1,4 +1,6 @@
 from dash import Dash,html,dcc,Input,Output
+import numpy as np
+import pandas as pd
 import plotly.express as px
 df = px.data.iris()
 app = Dash(__name__)
